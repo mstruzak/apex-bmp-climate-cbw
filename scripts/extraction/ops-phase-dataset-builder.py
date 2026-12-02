@@ -22,7 +22,7 @@ HIST_DIR = # path to historic runs
 OUT_CSV  = # output path + filename csv
 
 FUT_START_YEAR, FUT_END_YEAR   = 2021, 2090
-HIST_START_YEAR, HIST_END_YEAR = 1990, 1999
+HIST_START_YEAR, HIST_END_YEAR = 1991, 2000
 
 REGIONS = ["a", "cp", "p", "vr"]
 CROPS   = ["corn", "soy", "wheat", "alfalfa"]
