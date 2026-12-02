@@ -1,11 +1,13 @@
 # apex-bmp-climate-cbw
-Code and data for study on agricultural best management practice (BMP) total nitrogen, total phosphorus, and sediment removal efficiencies will change under future climate scenarios (RCP 4.5 & 8.5) in the Chesapeake Bay Watershed, using [APEX](https://epicapex.tamu.edu) v1501 at field scale. 
+Code and data for study on agricultural best management practice (BMP) performance under climate change in the Chesapeake Bay Watershed. Total nitrogen, total phosphorus, and sediment removal efficiencies are evaluated under future climate scenarios (RCP 4.5 & 8.5) in the watershed, using [APEX](https://epicapex.tamu.edu) v1501 at field scale. The objective is to help inform the Chesapeake Bay Program's existing BMP accounting framework.
 
-Manuscript: in preparation for journal submission (link/DOI to be added on acceptance)
+Deliverables:
+- Technical Report (internal to [Chesapeake Bay Program](https://www.google.com/search?client=safari&rls=en&q=chesapeake+bay+program&ie=UTF-8&oe=UTF-8))
+- Manuscript: in preparation for journal submission (link/DOI to be added on acceptance)
 
 ## what's here?
 
-This repository contains the code, data, and derived results behind the paper's figures and tables. It does **not** contain the full APEX input/output archive (raw scenario files across all region x BMP x crop x climate regime combinations). A representative subset of raw APEX input/output files for one region/crop/BMP combination is included under 'data/example_apex_io/'.
+This repository contains the code behind the paper's results and figures. It does **not** contain the full APEX input/output archive (raw scenario files across all region x BMP x crop x climate regime combinations) **nor** the post-processed datasets. Models, input data, and derived datasets can be found on Zenodo [link/DOI to be added on acceptance] A representative subset of raw APEX input/output files for one region/crop/BMP combination is included under 'data/example_apex_io/'.
 
 ## workflow
 1. **`src/toolbox/`** - functions that edit APEX input files (.SOL, .OPC, .SUB), build/extend spin-up periods, apply climate perturbations, and process raw weather data into APEX-ready `.dly`/`.hly`/`.WP1` files. Code associated with running a variance-based (Sobol) sensitivity analysis also lives here.
